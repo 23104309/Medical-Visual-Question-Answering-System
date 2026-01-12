@@ -62,37 +62,6 @@ Image + Question → Pretrained VLM → Medical Adapter → Task Head → Answer
 - Support for both generative and discriminative tasks
 - Better zero-shot performance on medical concepts
 
-## 📊 Performance Comparison
-
-### Overall Metrics
-| Metric | CNN-LSTM | VLM | Improvement |
-|--------|----------|-----|-------------|
-| Accuracy | 67.8% | 81.3% | +13.5% |
-| Precision | 0.72 | 0.84 | +0.12 |
-| Recall | 0.68 | 0.82 | +0.14 |
-| F1-Score | 0.70 | 0.83 | +0.13 |
-
-### Question Type Performance
-#### Closed-ended Questions
-- **Yes/No**: CNN-LSTM (85.3%) vs VLM (92.1%)
-- **Multiple Choice**: CNN-LSTM (78.2%) vs VLM (88.5%)
-- **Counting**: CNN-LSTM (72.5%) vs VLM (84.3%)
-- **Location**: CNN-LSTM (69.8%) vs VLM (81.7%)
-
-#### Open-ended Questions
-- **Diagnosis**: CNN-LSTM (62.4%) vs VLM (78.9%)
-- **Description**: CNN-LSTM (58.7%) vs VLM (75.3%)
-- **Reasoning**: CNN-LSTM (55.3%) vs VLM (72.8%)
-- **Treatment**: CNN-LSTM (51.2%) vs VLM (69.5%)
-
-### Resource Requirements
-| Aspect | CNN-LSTM | VLM | Ratio |
-|--------|----------|-----|-------|
-| Model Size | 125 MB | 450 MB | 3.6× |
-| Parameters | 28.5M | 185.2M | 6.5× |
-| Inference Time | 45 ms | 120 ms | 2.67× |
-| Training Time | 8.5 hrs | 12.3 hrs | 1.45× |
-
 ## 🚀 Getting Started
 
 ### Prerequisites
